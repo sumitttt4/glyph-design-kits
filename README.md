@@ -1,6 +1,15 @@
 # Glyph Design Kits — 26 Free `DESIGN.md` Systems + Claude Code Anti-Slop Lint Hook
 
+[![MIT License](https://img.shields.io/badge/license-MIT-1FA696.svg)](./LICENSE)
+[![Starter Kits](https://img.shields.io/badge/starter_kits-26_WCAG_AA-0A0A0A.svg)](https://glyph.software/kits)
+[![Claude Code Hook](https://img.shields.io/badge/Claude_Code-PostToolUse_Hook-FF4500.svg)](#how-the-glyph-lint-posttooluse-hook-works)
+[![Hosted MCP](https://img.shields.io/badge/MCP-glyph.software%2Fmcp-2563EB.svg)](https://glyph.software/mcp)
+
 Stop Claude Code, Cursor, Lovable, v0, and Codex from styling your app with stock Tailwind purple gradients and Inter defaults.
+
+<p align="center">
+  <img src="./assets/glyph-lint-demo.svg" alt="Claude Code PostToolUse glyph-lint hook blocking off-brand Tailwind classes and enforcing DESIGN.md tokens" width="100%" />
+</p>
 
 This open-source repository ships **26 complete, WCAG-verified brand systems** ready to drop into any Next.js, Tailwind v4, or shadcn/ui project — each bundled with:
 

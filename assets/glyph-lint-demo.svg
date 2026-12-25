@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-label="Glyph Design Kits — Claude Code PostToolUse anti-slop lint hook demo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0C0E"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <linearGradient id="slopGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF4500" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF4500" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1120" height="480" rx="20" fill="url(#bg)"/>
+  <circle cx="1020" cy="430" r="240" fill="url(#ember)"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="478.5" rx="19.5" fill="none" stroke="#262930" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1120" height="44" rx="20" fill="#121419"/>
+  <rect x="0" y="24" width="1120" height="20" fill="#121419"/>
+  <line x1="0" y1="44" x2="1120" y2="44" stroke="#22252C" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#FF5F56"/>
+  <circle cx="42" cy="22" r="5.5" fill="#FFBD2E"/>
+  <circle cx="60" cy="22" r="5.5" fill="#27C93F"/>
+  <text x="86" y="26" class="mono" font-size="12.5" fill="#9CA3AF">claude-code — .claude/hooks/glyph-lint.mjs (PostToolUse)</text>
+  <rect x="928" y="11" width="170" height="22" rx="11" fill="#1F242D" stroke="#2E3440"/>
+  <circle cx="943" cy="22" r="4" fill="#1FA696"/>
+  <text x="955" y="26" class="mono" font-size="11" fill="#E5E7EB">26 WCAG AA Kits · MIT</text>
+
+  <!-- LEFT PANEL: Terminal Output -->
+  <g transform="translate(28, 66)">
+    <text x="0" y="18" class="mono" font-size="13.5" fill="#9CA3AF">$</text>
+    <text x="16" y="18" class="mono" font-size="13.5" fill="#F9FAFB" font-weight="600">npx glyph-brand init kit-fintech-dark</text>
+    <text x="0" y="42" class="mono" font-size="12.5" fill="#1FA696">✓ Installed DESIGN.md, CLAUDE.md, brand/tokens.css, .mcp.json, glyph-lint.mjs</text>
+
+    <line x1="0" y1="60" x2="650" y2="60" stroke="#22252C" stroke-width="1"/>
+
+    <text x="0" y="84" class="mono" font-size="12.5" fill="#9CA3AF">Claude Code → Edit <tspan fill="#E5E7EB">src/components/PricingCard.tsx</tspan></text>
+
+    <!-- Blocked edit box -->
+    <rect x="0" y="98" width="654" height="114" rx="10" fill="#1E1417" stroke="#5C232A" stroke-width="1"/>
+    <rect x="12" y="110" width="218" height="22" rx="6" fill="#7F1D1D"/>
+    <text x="22" y="125" class="mono" font-size="11.5" font-weight="700" fill="#FCA5A5">✕ PostToolUse BLOCKED · exit 2</text>
+
+    <text x="14" y="152" class="mono" font-size="12.5" fill="#F87171">- &lt;button className="bg-indigo-600 hover:bg-purple-500 text-white"&gt;</text>
+    <text x="14" y="174" class="mono" font-size="12" fill="#E5E7EB">Off-brand Tailwind defaults: <tspan fill="#FCA5A5">bg-indigo-600</tspan>, <tspan fill="#FCA5A5">bg-purple-500</tspan></text>
+    <text x="14" y="196" class="mono" font-size="12" fill="#FCD34D">→ Fix: Replace with bg-brand-primary (#1FA696) from DESIGN.md</text>
+
+    <!-- Auto-corrected edit box -->
+    <text x="0" y="236" class="mono" font-size="12.5" fill="#9CA3AF">Claude Code → Auto-fix <tspan fill="#E5E7EB">src/components/PricingCard.tsx</tspan></text>
+    <rect x="0" y="248" width="654" height="96" rx="10" fill="#101E1C" stroke="#1C4E46" stroke-width="1"/>
+    <rect x="12" y="260" width="204" height="22" rx="6" fill="#115E59"/>
+    <text x="22" y="275" class="mono" font-size="11.5" font-weight="700" fill="#99F6E4">✓ PostToolUse PASSED · exit 0</text>
+
+    <text x="14" y="302" class="mono" font-size="12.5" fill="#34D399">+ &lt;button className="bg-brand-primary text-brand-on-primary"&gt;</text>
+    <text x="14" y="326" class="mono" font-size="12" fill="#A7F3D0">All tokens match glyph.brand.json · Contrast verified (WCAG AA)</text>
+
+    <!-- Prompt cursor -->
+    <text x="0" y="376" class="mono" font-size="12.5" fill="#6B7280">Zero raw hex codes. Zero stock purple gradients. Works in Claude Code, Cursor &amp; Lovable.</text>
+    <rect x="638" y="364" width="8" height="15" rx="1.5" fill="#FF4500" class="blink"/>
+  </g>
+
+  <!-- Divider -->
+  <line x1="704" y1="64" x2="704" y2="454" stroke="#22252C" stroke-width="1"/>
+
+  <!-- RIGHT PANEL: Before vs After UI Preview -->
+  <g transform="translate(728, 66)">
+    <!-- BEFORE: Stock AI Slop -->
+    <text x="0" y="14" class="sans" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9CA3AF">WITHOUT GLYPH-LINT</text>
+    <rect x="0" y="24" width="364" height="118" rx="12" fill="#171923" stroke="#2D3142"/>
+    <rect x="16" y="40" width="108" height="18" rx="9" fill="#312E81"/>
+    <text x="26" y="53" class="sans" font-size="10.5" font-weight="600" fill="#C7D2FE">Generic AI UI</text>
+    <text x="16" y="80" class="sans" font-size="16" font-weight="700" fill="#E5E7EB">Supercharge your workflow</text>
+    <rect x="16" y="94" width="144" height="32" rx="8" fill="url(#slopGrad)"/>
+    <text x="48" y="114" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">Get Started →</text>
+    <rect x="278" y="40" width="70" height="22" rx="6" fill="#451A1E" stroke="#7F1D1D"/>
+    <text x="289" y="55" class="mono" font-size="10.5" font-weight="700" fill="#FCA5A5">BLOCKED</text>
+
+    <!-- AFTER: Ledgerline Kit -->
+    <text x="0" y="172" class="sans" font-size="11" font-weight="700" letter-spacing="1.2" fill="#1FA696">WITH DESIGN.MD · LEDGERLINE KIT</text>
+    <rect x="0" y="182" width="364" height="150" rx="12" fill="#0F1419" stroke="#1FA696" stroke-width="1.2"/>
+    <rect x="16" y="198" width="118" height="20" rx="5" fill="#142926" stroke="#1FA696" stroke-opacity="0.4"/>
+    <text x="25" y="212" class="mono" font-size="10.5" fill="#5EEAD4">Manrope · #1FA696</text>
+    <rect x="282" y="198" width="66" height="20" rx="5" fill="#115E59"/>
+    <text x="292" y="212" class="mono" font-size="10.5" font-weight="700" fill="#CCFBF1">WCAG AA</text>
+
+    <text x="16" y="246" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Treasury settlement, automated.</text>
+    <text x="16" y="266" class="sans" font-size="12" fill="#94A3B8">Real-time ledger tokens enforced on every edit.</text>
+
+    <rect x="16" y="282" width="144" height="34" rx="7" fill="#1FA696"/>
+    <text x="38" y="303" class="sans" font-size="12.5" font-weight="700" fill="#041513">Open treasury →</text>
+    <rect x="170" y="282" width="114" height="34" rx="7" fill="none" stroke="#C27E19" stroke-width="1.2"/>
+    <text x="188" y="303" class="sans" font-size="12" font-weight="600" fill="#FBBF24">View tokens</text>
+
+    <!-- 26 Kits Swatch Strip -->
+    <text x="0" y="356" class="mono" font-size="11" fill="#9CA3AF">26 FREE KITS INCLUDED (FINTECH, AI, DEVTOOLS, HEALTH, ECOMMERCE…)</text>
+    <g transform="translate(0, 366)">
+      <rect x="0"   y="0" width="24" height="16" rx="4" fill="#1FA696"/>
+      <rect x="28"  y="0" width="24" height="16" rx="4" fill="#1F4ED8"/>
+      <rect x="56"  y="0" width="24" height="16" rx="4" fill="#0EA54B"/>
+      <rect x="84"  y="0" width="24" height="16" rx="4" fill="#F26D04"/>
+      <rect x="112" y="0" width="24" height="16" rx="4" fill="#0F766E"/>
+      <rect x="140" y="0" width="24" height="16" rx="4" fill="#5B7F6B"/>
+      <rect x="168" y="0" width="24" height="16" rx="4" fill="#E11D48"/>
+      <rect x="196" y="0" width="24" height="16" rx="4" fill="#B45309"/>
+      <rect x="224" y="0" width="24" height="16" rx="4" fill="#7C4A2D"/>
+      <rect x="252" y="0" width="24" height="16" rx="4" fill="#9F1239"/>
+      <rect x="280" y="0" width="24" height="16" rx="4" fill="#5B3C88"/>
+      <rect x="308" y="0" width="24" height="16" rx="4" fill="#0369A1"/>
+      <rect x="336" y="0" width="28" height="16" rx="4" fill="#FF4500"/>
+    </g>
+  </g>
+</svg>
