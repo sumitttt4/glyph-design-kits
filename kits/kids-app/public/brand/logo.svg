@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234.36 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M34.07 34.07L9 34.07A25.07 25.07 0 0 1 34.07 9ZM65.93 34.07L65.93 9A25.07 25.07 0 0 1 91 34.07ZM65.93 65.93L91 65.93A25.07 25.07 0 0 1 65.93 91ZM34.07 65.93L34.07 91A25.07 25.07 0 0 1 9 65.93ZM62.53 9A25.07 25.07 0 0 1 37.47 34.07A25.07 25.07 0 0 1 62.53 9ZM91 62.53A25.07 25.07 0 0 1 65.93 37.47A25.07 25.07 0 0 1 91 62.53ZM37.47 91A25.07 25.07 0 0 1 62.53 65.93A25.07 25.07 0 0 1 37.47 91ZM9 37.47A25.07 25.07 0 0 1 34.07 62.53A25.07 25.07 0 0 1 9 37.47Z" fill="#7C3AED" fill-rule="evenodd"/><path d="M37.47 50A12.53 12.53 0 1 0 62.53 50A12.53 12.53 0 1 0 37.47 50Z" fill="#FB923C" data-tone="1" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Pebble Club" fill="#231942" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M0 70V0H30C63 0 63 46 30 46H15V70ZM15 14V32H29C43 32 43 14 29 14Z"/><path transform="translate(60 0)" d="M54 48H14Q19 67 40 54L49 62C33 80 0 71 0 43C0 7 57 4 54 48ZM14 38H40C38 23 17 23 14 38Z"/><path transform="translate(119 0)" d="M0 0H14V22C34 6 54 23 54 43S34 80 14 64V70H0ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/><path transform="translate(178 0)" d="M0 0H14V22C34 6 54 23 54 43S34 80 14 64V70H0ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/><path transform="translate(237 0)" d="M0 0H14V70H0Z"/><path transform="translate(256 0)" d="M54 48H14Q19 67 40 54L49 62C33 80 0 71 0 43C0 7 57 4 54 48ZM14 38H40C38 23 17 23 14 38Z"/><path transform="translate(339 0)" d="M65 20L52 27C45 6 15 10 15 35S45 64 52 43L65 50C51 85 0 75 0 35S51 -15 65 20Z"/><path transform="translate(409 0)" d="M0 0H14V70H0Z"/><path transform="translate(428 0)" d="M0 16H14V46C14 63 36 62 36 46V16H50V70H36V64C25 77 0 72 0 49Z"/><path transform="translate(483 0)" d="M0 0H14V22C34 6 54 23 54 43S34 80 14 64V70H0ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/></g>
+    
+</svg>

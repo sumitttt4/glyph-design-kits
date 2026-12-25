@@ -1,0 +1,185 @@
+{
+  "$schema": "https://glyph.software/schema/glyph.brand.json",
+  "name": "Northfold",
+  "palette": {
+    "#0A0A0A": {
+      "variable": "--brand-primary",
+      "tailwind": "brand-primary"
+    },
+    "#F44F2B": {
+      "variable": "--brand-accent",
+      "tailwind": "brand-accent"
+    },
+    "#F4F1EC": {
+      "variable": "--brand-background",
+      "tailwind": "brand-background"
+    },
+    "#FFFFFF": {
+      "variable": "--brand-surface",
+      "tailwind": "brand-surface"
+    },
+    "#55514C": {
+      "variable": "--brand-muted",
+      "tailwind": "brand-muted"
+    },
+    "#DED9D1": {
+      "variable": "--brand-border",
+      "tailwind": "brand-border"
+    },
+    "#191919": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#292929": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#EEEEEE": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#D9D7D2": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#81807D": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#E9E6E2": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#A6A4A1": {
+      "variable": "--ds-border-strong"
+    },
+    "#19782C": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#E3EBDB": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#C0E0B9": {
+      "variable": "--ds-status-success-border"
+    },
+    "#905B09": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#EFE4D7": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#E5CBAE": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#B42B22": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#F1DED6": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#E9B8AA": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#2264B4": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#E2E2E7": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#BDC4DC": {
+      "variable": "--ds-status-info-border"
+    },
+    "#E1E1E1": {
+      "variable": "--ds-action-primary-bg"
+    },
+    "#D2D2D2": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#C2C2C2": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#000000": {
+      "variable": "--ds-action-primary-fg"
+    },
+    "#19140F": {
+      "variable": "--ds-action-secondary-bg"
+    },
+    "#231F1B": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#F3EFEB": {
+      "variable": "--ds-action-secondary-fg"
+    },
+    "#211F1D": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#6B6865": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#A19890": {
+      "variable": "--ds-text-subtle"
+    },
+    "#0D0906": {
+      "variable": "--ds-surface-page"
+    },
+    "#1A1716": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#261E17": {
+      "variable": "--ds-surface-overlay"
+    },
+    "#2F2922": {
+      "variable": "--ds-border-default"
+    },
+    "#4A4744": {
+      "variable": "--ds-border-strong"
+    },
+    "#FF8F73": {
+      "variable": "--ds-focus-ring"
+    },
+    "#4BDD6C": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#1D2C1B": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#2C572F": {
+      "variable": "--ds-status-success-border"
+    },
+    "#DDA04B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#2E2317": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#594224": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#E45B51": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#2F1A16": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#5A2923": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#4B8DDD": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#1D212B": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#2B3B55": {
+      "variable": "--ds-status-info-border"
+    }
+  },
+  "fonts": [
+    "Syne",
+    "Manrope"
+  ],
+  "allowTailwindColors": [],
+  "ignore": [
+    "brand/tokens.css",
+    "brand/**",
+    "public/**",
+    "**/*.svg",
+    "node_modules/**",
+    ".next/**",
+    "dist/**"
+  ]
+}

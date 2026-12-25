@@ -1,0 +1,189 @@
+{
+  "$schema": "https://glyph.software/schema/glyph.brand.json",
+  "name": "Arcadia",
+  "palette": {
+    "#5B3C88": {
+      "variable": "--brand-primary",
+      "tailwind": "brand-primary"
+    },
+    "#B48370": {
+      "variable": "--brand-accent",
+      "tailwind": "brand-accent"
+    },
+    "#F7F5F9": {
+      "variable": "--brand-background",
+      "tailwind": "brand-background"
+    },
+    "#FFFFFF": {
+      "variable": "--brand-surface",
+      "tailwind": "brand-surface"
+    },
+    "#251838": {
+      "variable": "--brand-text",
+      "tailwind": "brand-ink"
+    },
+    "#5E5468": {
+      "variable": "--brand-muted",
+      "tailwind": "brand-muted"
+    },
+    "#E5DFEA": {
+      "variable": "--brand-border",
+      "tailwind": "brand-border"
+    },
+    "#69459D": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#7850B2": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#F0EFF2": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#E0DCE4": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#92899D": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#EEEBF1": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#B3ACBB": {
+      "variable": "--ds-border-strong"
+    },
+    "#1A7940": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#E5EFE9": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#C1E3CA": {
+      "variable": "--ds-status-success-border"
+    },
+    "#A05203": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#F3E6E2": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#E8C8B6": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#B4222C": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#F4E1E2": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#EBBAB6": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#2264B4": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#E4E5F2": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#BEC7E5": {
+      "variable": "--ds-status-info-border"
+    },
+    "#B59BE4": {
+      "variable": "--ds-action-primary-bg"
+    },
+    "#A383DD": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#916BD7": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#000000": {
+      "variable": "--ds-action-primary-fg"
+    },
+    "#181411": {
+      "variable": "--ds-action-secondary-bg"
+    },
+    "#221F1C": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#F2F0ED": {
+      "variable": "--ds-action-secondary-fg"
+    },
+    "#211F1E": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#6A6866": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#9E9993": {
+      "variable": "--ds-text-subtle"
+    },
+    "#0C0A07": {
+      "variable": "--ds-surface-page"
+    },
+    "#191816": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#241E19": {
+      "variable": "--ds-surface-overlay"
+    },
+    "#2D2925": {
+      "variable": "--ds-border-default"
+    },
+    "#494745": {
+      "variable": "--ds-border-strong"
+    },
+    "#E2A892": {
+      "variable": "--ds-focus-ring"
+    },
+    "#4BDD8A": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#1D2D1F": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#2C573A": {
+      "variable": "--ds-status-success-border"
+    },
+    "#DD8D4B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#2E2117": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#593C24": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#E8555E": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#2F1A18": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#592727": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#4B8DDD": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#1C212B": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#2B3B56": {
+      "variable": "--ds-status-info-border"
+    }
+  },
+  "fonts": [
+    "Lora",
+    "Lato"
+  ],
+  "allowTailwindColors": [],
+  "ignore": [
+    "brand/tokens.css",
+    "brand/**",
+    "public/**",
+    "**/*.svg",
+    "node_modules/**",
+    ".next/**",
+    "dist/**"
+  ]
+}

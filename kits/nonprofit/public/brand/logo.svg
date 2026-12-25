@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 291.20000000000005 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M90.65 66.84A44 14.5 22.5 1 1 9.35 33.16A44 14.5 22.5 1 1 90.65 66.84ZM66.84 90.65A44 14.5 67.5 1 1 33.16 9.35A44 14.5 67.5 1 1 66.84 90.65ZM33.16 90.65A44 14.5 112.5 1 1 66.84 9.35A44 14.5 112.5 1 1 33.16 90.65ZM9.35 66.84A44 14.5 157.5 1 1 90.65 33.16A44 14.5 157.5 1 1 9.35 66.84Z" fill="#B45309" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Commonground" fill="#231A10" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M65 20L52 27C45 6 15 10 15 35S45 64 52 43L65 50C51 85 0 75 0 35S51 -15 65 20Z"/><path transform="translate(70 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(131 0)" d="M0 70V16H14V22Q30 8 44 23C57 8 80 15 80 36V70H66V38C66 25 47 25 47 38V70H33V38C33 25 14 25 14 38V70Z"/><path transform="translate(216 0)" d="M0 70V16H14V22Q30 8 44 23C57 8 80 15 80 36V70H66V38C66 25 47 25 47 38V70H33V38C33 25 14 25 14 38V70Z"/><path transform="translate(301 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(362 0)" d="M0 70V16H14V22C25 9 50 14 50 37V70H36V40C36 23 14 24 14 40V70Z"/><path transform="translate(417 0)" d="M54 16V63Q54 96 9 84L13 72Q40 80 40 62C20 76 0 61 0 42C0 23 20 6 40 22V16ZM14 42C14 23 40 23 40 42S14 61 14 42Z"/><path transform="translate(476 0)" d="M0 70V16H14V24Q20 14 34 16V31Q14 28 14 46V70Z"/><path transform="translate(515 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(576 0)" d="M0 16H14V46C14 63 36 62 36 46V16H50V70H36V64C25 77 0 72 0 49Z"/><path transform="translate(631 0)" d="M0 70V16H14V22C25 9 50 14 50 37V70H36V40C36 23 14 24 14 40V70Z"/><path transform="translate(686 0)" d="M0 43C0 23 20 6 40 22V0H54V70H40V64C20 80 0 63 0 43ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/></g>
+    
+</svg>

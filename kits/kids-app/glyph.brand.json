@@ -1,0 +1,188 @@
+{
+  "$schema": "https://glyph.software/schema/glyph.brand.json",
+  "name": "Pebble Club",
+  "palette": {
+    "#7C3AED": {
+      "variable": "--brand-primary",
+      "tailwind": "brand-primary"
+    },
+    "#DC7611": {
+      "variable": "--brand-accent",
+      "tailwind": "brand-accent"
+    },
+    "#FFFBF5": {
+      "variable": "--brand-background",
+      "tailwind": "brand-background"
+    },
+    "#FFFFFF": {
+      "variable": "--brand-surface",
+      "tailwind": "brand-surface"
+    },
+    "#231942": {
+      "variable": "--brand-text",
+      "tailwind": "brand-ink"
+    },
+    "#5C5470": {
+      "variable": "--brand-muted",
+      "tailwind": "brand-muted"
+    },
+    "#EFE6DA": {
+      "variable": "--brand-border",
+      "tailwind": "brand-border"
+    },
+    "#8F56F0": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#A172F2": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#F0EFF3": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#E7E1E2": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#968CA0": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#F5F1ED": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#B8B0BC": {
+      "variable": "--ds-border-strong"
+    },
+    "#007E3E": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#ECF4E6": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#C7E7C7": {
+      "variable": "--ds-status-success-border"
+    },
+    "#A3550A": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#FAEBDF": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#EDCCB3": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#B4222C": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#FBE6DF": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#F0BEB3": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#2264B4": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#EBEBEF": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#C4CBE2": {
+      "variable": "--ds-status-info-border"
+    },
+    "#AF96FF": {
+      "variable": "--ds-action-primary-bg"
+    },
+    "#9877FF": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#8059FF": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#000000": {
+      "variable": "--ds-action-primary-fg"
+    },
+    "#15141A": {
+      "variable": "--ds-action-secondary-bg"
+    },
+    "#201F25": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#F0EFF4": {
+      "variable": "--ds-action-secondary-fg"
+    },
+    "#1F1F22": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#68686C": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#9A98A3": {
+      "variable": "--ds-text-subtle"
+    },
+    "#0A090E": {
+      "variable": "--ds-surface-page"
+    },
+    "#18171A": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#1E1D26": {
+      "variable": "--ds-surface-overlay"
+    },
+    "#2A2931": {
+      "variable": "--ds-border-default"
+    },
+    "#47474A": {
+      "variable": "--ds-border-strong"
+    },
+    "#F99F5B": {
+      "variable": "--ds-focus-ring"
+    },
+    "#4BDD8A": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#1C2C23": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#2B573D": {
+      "variable": "--ds-status-success-border"
+    },
+    "#DD8B4B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#2E211A": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#583B27": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#E85560": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#2E191B": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#59272A": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#4B8DDD": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#1A212E": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#293B59": {
+      "variable": "--ds-status-info-border"
+    }
+  },
+  "fonts": [
+    "Quicksand"
+  ],
+  "allowTailwindColors": [],
+  "ignore": [
+    "brand/tokens.css",
+    "brand/**",
+    "public/**",
+    "**/*.svg",
+    "node_modules/**",
+    ".next/**",
+    "dist/**"
+  ]
+}

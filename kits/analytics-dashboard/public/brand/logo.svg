@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.88000000000002 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M8 41.6L22.08 27.6L22.08 76L8 90ZM42.96 24L57.04 10L57.04 76L42.96 90ZM77.92 41.6L92 27.6L92 76L77.92 90Z" fill="#6D28D9" fill-rule="evenodd"/><path d="M25.48 18.8L39.56 32.8L39.56 90L25.48 76ZM60.44 18.8L74.52 32.8L74.52 90L60.44 76Z" fill="#10B981" data-tone="1" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Signalroom" fill="#111018" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M54 18L40 22C37 9 15 10 15 20C15 31 55 24 55 49C55 77 6 78 0 52L14 47C18 62 40 60 40 50C40 38 0 46 0 20C0 -6 47 -9 54 18Z"/><path transform="translate(61 0)" d="M0 0H14V10H0ZM0 16H14V70H0Z"/><path transform="translate(81 0)" d="M54 16V63Q54 96 9 84L13 72Q40 80 40 62C20 76 0 61 0 42C0 23 20 6 40 22V16ZM14 42C14 23 40 23 40 42S14 61 14 42Z"/><path transform="translate(141 0)" d="M0 70V16H14V22C25 9 50 14 50 37V70H36V40C36 23 14 24 14 40V70Z"/><path transform="translate(197 0)" d="M0 43C0 23 20 6 40 22V16H54V70H40V64C20 80 0 63 0 43ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/><path transform="translate(257 0)" d="M0 0H14V70H0Z"/><path transform="translate(277 0)" d="M0 70V16H14V24Q20 14 34 16V31Q14 28 14 46V70Z"/><path transform="translate(317 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(379 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(441 0)" d="M0 70V16H14V22Q30 8 44 23C57 8 80 15 80 36V70H66V38C66 25 47 25 47 38V70H33V38C33 25 14 25 14 38V70Z"/></g>
+    
+</svg>

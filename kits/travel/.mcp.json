@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glyph": {
+      "type": "http",
+      "url": "https://glyph.software/mcp?brand=kit-travel"
+    }
+  }
+}

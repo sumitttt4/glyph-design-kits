@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204.96 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M50 4.75L59.05 13.8L43.21 29.64L34.16 20.58ZM20.58 34.16L29.64 43.21L13.8 59.05L4.75 50ZM56.79 34.16L65.84 43.21L43.21 65.84L34.16 56.79ZM86.2 40.95L95.25 50L79.42 65.84L70.36 56.79ZM56.79 70.36L65.84 79.42L50 95.25L40.95 86.2Z" fill="#1C1917" fill-rule="evenodd"/><path d="M61.31 16.06L83.94 38.69L74.89 47.74L52.26 25.11ZM31.9 22.85L47.74 38.69L38.69 47.74L22.85 31.9ZM61.31 52.26L77.15 68.1L68.1 77.15L52.26 61.31ZM25.11 52.26L47.74 74.89L38.69 83.94L16.06 61.31Z" fill="#B45309" data-tone="1" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Hallmade" fill="#1C1917" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M0 0H15V28H43V0H58V70H43V42H15V70H0Z"/><path transform="translate(64 0)" d="M4 28C4 14 43 7 43 33V59Q43 66 49 62V67Q37 76 30 64C-5 90 -16 40 29 37V30Q29 15 16 22Q20 36 7 34ZM29 42Q11 45 15 59Q20 68 29 58Z"/><path transform="translate(119 0)" d="M0 3L20 0V65H26V70H0V65H6V8H0Z"/><path transform="translate(151 0)" d="M0 3L20 0V65H26V70H0V65H6V8H0Z"/><path transform="translate(183 0)" d="M0 70V16H14V22Q30 8 44 23C57 8 80 15 80 36V70H66V38C66 25 47 25 47 38V70H33V38C33 25 14 25 14 38V70Z"/><path transform="translate(269 0)" d="M4 28C4 14 43 7 43 33V59Q43 66 49 62V67Q37 76 30 64C-5 90 -16 40 29 37V30Q29 15 16 22Q20 36 7 34ZM29 42Q11 45 15 59Q20 68 29 58Z"/><path transform="translate(324 0)" d="M0 43C0 23 20 6 40 22V0H54V70H40V64C20 80 0 63 0 43ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/><path transform="translate(384 0)" d="M47 41H15C14 66 32 70 45 54L48 57C34 83 0 71 0 44C0 6 48 6 47 41ZM15 36H33C33 15 17 13 15 36Z"/></g>
+    
+</svg>

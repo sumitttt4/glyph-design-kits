@@ -1,0 +1,189 @@
+{
+  "$schema": "https://glyph.software/schema/glyph.brand.json",
+  "name": "Tallyfold",
+  "palette": {
+    "#1F4ED8": {
+      "variable": "--brand-primary",
+      "tailwind": "brand-primary"
+    },
+    "#289D9C": {
+      "variable": "--brand-accent",
+      "tailwind": "brand-accent"
+    },
+    "#F7F8FA": {
+      "variable": "--brand-background",
+      "tailwind": "brand-background"
+    },
+    "#FFFFFF": {
+      "variable": "--brand-surface",
+      "tailwind": "brand-surface"
+    },
+    "#0E1525": {
+      "variable": "--brand-text",
+      "tailwind": "brand-ink"
+    },
+    "#535D6E": {
+      "variable": "--brand-muted",
+      "tailwind": "brand-muted"
+    },
+    "#E2E6EC": {
+      "variable": "--brand-border",
+      "tailwind": "brand-border"
+    },
+    "#3460E2": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#4F75E6": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#EFEFF0": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#DDDEE2": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#858893": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#ECEEF0": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#A9ACB4": {
+      "variable": "--ds-border-strong"
+    },
+    "#1A7940": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#E5F2EA": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#C1E5CB": {
+      "variable": "--ds-status-success-border"
+    },
+    "#A3520B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#F3E8E3": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#E9C9B6": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#B42234": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#F4E4E4": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#EBBCB9": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#2264B4": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#E4E8F3": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#BEC9E5": {
+      "variable": "--ds-status-info-border"
+    },
+    "#7AA7FF": {
+      "variable": "--ds-action-primary-bg"
+    },
+    "#5B93FF": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#3D7FFF": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#000000": {
+      "variable": "--ds-action-primary-fg"
+    },
+    "#12151B": {
+      "variable": "--ds-action-secondary-bg"
+    },
+    "#1D2026": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#EEF0F5": {
+      "variable": "--ds-action-secondary-fg"
+    },
+    "#1E1F23": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#67686C": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#959AA4": {
+      "variable": "--ds-text-subtle"
+    },
+    "#080A0F": {
+      "variable": "--ds-surface-page"
+    },
+    "#17181B": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#1A1F27": {
+      "variable": "--ds-surface-overlay"
+    },
+    "#262A32": {
+      "variable": "--ds-border-default"
+    },
+    "#46474B": {
+      "variable": "--ds-border-strong"
+    },
+    "#5DC2C1": {
+      "variable": "--ds-focus-ring"
+    },
+    "#4BDD8A": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#1A2D24": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#29573D": {
+      "variable": "--ds-status-success-border"
+    },
+    "#DD8A4B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#2D211B": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#583B28": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#E85566": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#2D1A1D": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#58282D": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#4B8DDD": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#19212F": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#273B59": {
+      "variable": "--ds-status-info-border"
+    }
+  },
+  "fonts": [
+    "Plus Jakarta Sans",
+    "Inter"
+  ],
+  "allowTailwindColors": [],
+  "ignore": [
+    "brand/tokens.css",
+    "brand/**",
+    "public/**",
+    "**/*.svg",
+    "node_modules/**",
+    ".next/**",
+    "dist/**"
+  ]
+}

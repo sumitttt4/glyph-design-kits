@@ -1,0 +1,131 @@
+/* Wayfare brand tokens. Import once in the root layout. */
+:root {
+  --brand-primary: #0369A1;
+  --brand-accent: #E36D22;
+  --brand-background: #F7FAFC;
+  --brand-surface: #FFFFFF;
+  --brand-text: #0B1B2B;
+  --brand-muted: #4D5D6C;
+  --brand-border: #DFE7EE;
+  --brand-font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --brand-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+.dark {
+  --brand-primary: #6EB2E6;
+  --brand-accent: #FF9559;
+  --brand-background: #0d0906;
+  --brand-surface: #19140f;
+  --brand-text: #F3EFEB;
+  --brand-muted: #A19890;
+  --brand-border: #2f2922;
+}
+
+/* Tailwind v4: brand utilities such as bg-brand-primary, text-brand-text and font-display. */
+@theme inline {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-background: var(--brand-background);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-text: var(--brand-text);
+  --color-brand-ink: var(--brand-text);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-border: var(--brand-border);
+  --font-display: var(--brand-font-display);
+  --font-body: var(--brand-font-body);
+}
+
+.brand-field { background: linear-gradient(131deg, transparent 34%, rgba(255, 255, 255, 0.7) 50%, transparent 66%), radial-gradient(60% 75% at 85% 80%, rgba(3, 105, 161, 0.75), transparent 70%), radial-gradient(55% 65% at 80% 57%, rgba(227, 109, 34, 0.65), transparent 72%), radial-gradient(70% 70% at 37% 23%, rgba(233, 176, 140, 0.8), transparent 75%), #ffffff; }
+.dark .brand-field { background: linear-gradient(124deg, transparent 34%, rgba(255, 149, 89, 0.32) 50%, transparent 66%), radial-gradient(60% 75% at 81% 20%, rgba(110, 178, 230, 0.62), transparent 70%), radial-gradient(55% 65% at 19% 60%, rgba(255, 149, 89, 0.42), transparent 72%), radial-gradient(70% 70% at 42% 23%, rgba(58, 150, 221, 0.8), transparent 75%), #000306; }
+
+/* Semantic tokens: use these in components, not the raw brand colors. */
+:root {
+  --ds-action-primary-bg: #0369A1;
+  --ds-action-primary-bg-hover: #047dbf;
+  --ds-action-primary-bg-pressed: #0490dd;
+  --ds-action-primary-fg: #ffffff;
+  --ds-action-secondary-bg: #FFFFFF;
+  --ds-action-secondary-bg-hover: #eeeff1;
+  --ds-action-secondary-fg: #0B1B2B;
+  --ds-action-disabled-bg: #dde1e5;
+  --ds-action-disabled-fg: #848c97;
+  --ds-text-default: #0b1b2b;
+  --ds-text-subtle: #4d5d6c;
+  --ds-text-on-primary: #ffffff;
+  --ds-text-link: #0369a1;
+  --ds-surface-page: #F7FAFC;
+  --ds-surface-raised: #FFFFFF;
+  --ds-surface-sunken: #ecf0f3;
+  --ds-surface-overlay: #FFFFFF;
+  --ds-border-default: #DFE7EE;
+  --ds-border-strong: #a9b0b8;
+  --ds-focus-ring: #e36d22;
+  --ds-status-success-fg: #007e3e;
+  --ds-status-success-bg: #e5f3ec;
+  --ds-status-success-border: #c1e6cc;
+  --ds-status-warning-fg: #8e6202;
+  --ds-status-warning-bg: #f2ede6;
+  --ds-status-warning-border: #e7d4ba;
+  --ds-status-danger-fg: #b42236;
+  --ds-status-danger-bg: #f4e6e6;
+  --ds-status-danger-border: #ebbdbb;
+  --ds-status-info-fg: #2268b4;
+  --ds-status-info-bg: #e4eaf5;
+  --ds-status-info-border: #becce7;
+  --ds-shadow-sm: 0 1px 2px rgb(11 27 43 / 0.06);
+  --ds-shadow-md: 0 4px 12px -2px rgb(11 27 43 / 0.1);
+  --ds-shadow-lg: 0 16px 40px -8px rgb(11 27 43 / 0.16);
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 14px;
+  --ds-radius-full: 9999px;
+  --ds-duration-press: 120ms;
+  --ds-duration-fast: 130ms;
+  --ds-duration-normal: 170ms;
+  --ds-duration-slow: 220ms;
+  --ds-ease-standard: cubic-bezier(0.77, 0, 0.175, 1);
+  --ds-ease-enter: cubic-bezier(0.34, 1.3, 0.64, 1);
+  --ds-ease-exit: cubic-bezier(0.23, 1, 0.32, 1);
+  --ds-press-scale: 0.97;
+}
+.dark {
+  --ds-action-primary-bg: #6EB2E6;
+  --ds-action-primary-bg-hover: #54a4e2;
+  --ds-action-primary-bg-pressed: #3a96dd;
+  --ds-action-primary-fg: #000000;
+  --ds-action-secondary-bg: #19140f;
+  --ds-action-secondary-bg-hover: #231f1b;
+  --ds-action-secondary-fg: #F3EFEB;
+  --ds-action-disabled-bg: #211f1d;
+  --ds-action-disabled-fg: #6b6865;
+  --ds-text-default: #f3efeb;
+  --ds-text-subtle: #a19890;
+  --ds-text-on-primary: #000000;
+  --ds-text-link: #6eb2e6;
+  --ds-surface-page: #0d0906;
+  --ds-surface-raised: #19140f;
+  --ds-surface-sunken: #1a1716;
+  --ds-surface-overlay: #261e17;
+  --ds-border-default: #2f2922;
+  --ds-border-strong: #4a4744;
+  --ds-focus-ring: #ff9559;
+  --ds-status-success-fg: #4bdd8a;
+  --ds-status-success-bg: #1d2c1f;
+  --ds-status-success-border: #2c5739;
+  --ds-status-warning-fg: #ddaa4b;
+  --ds-status-warning-bg: #2e2517;
+  --ds-status-warning-border: #594524;
+  --ds-status-danger-fg: #e85567;
+  --ds-status-danger-bg: #2f1918;
+  --ds-status-danger-border: #59272a;
+  --ds-status-info-fg: #4b90dd;
+  --ds-status-info-bg: #1d212b;
+  --ds-status-info-border: #2b3c55;
+  --ds-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.5);
+  --ds-shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.55);
+  --ds-shadow-lg: 0 16px 40px -8px rgb(0 0 0 / 0.6);
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 14px;
+  --ds-radius-full: 9999px;
+}
+@media (prefers-reduced-motion: reduce) { :root { --ds-duration-press: 0ms; --ds-duration-fast: 0ms; --ds-duration-normal: 0ms; --ds-duration-slow: 0ms; --ds-press-scale: 1; } }

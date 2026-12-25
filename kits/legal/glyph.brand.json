@@ -1,0 +1,189 @@
+{
+  "$schema": "https://glyph.software/schema/glyph.brand.json",
+  "name": "Counsel & Co",
+  "palette": {
+    "#1E3A5F": {
+      "variable": "--brand-primary",
+      "tailwind": "brand-primary"
+    },
+    "#AA8751": {
+      "variable": "--brand-accent",
+      "tailwind": "brand-accent"
+    },
+    "#F8F7F4": {
+      "variable": "--brand-background",
+      "tailwind": "brand-background"
+    },
+    "#FFFFFF": {
+      "variable": "--brand-surface",
+      "tailwind": "brand-surface"
+    },
+    "#14202E": {
+      "variable": "--brand-text",
+      "tailwind": "brand-ink"
+    },
+    "#545D69": {
+      "variable": "--brand-muted",
+      "tailwind": "brand-muted"
+    },
+    "#E3E0DA": {
+      "variable": "--brand-border",
+      "tailwind": "brand-border"
+    },
+    "#254876": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#2D568E": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#EFF0F1": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#DEDFDE": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#898E94": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#EEEDEB": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#ADB0B3": {
+      "variable": "--ds-border-strong"
+    },
+    "#1A7940": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#E6F1E5": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#C2E4C7": {
+      "variable": "--ds-status-success-border"
+    },
+    "#8E6201": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#F3EBDF": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#E8D2B4": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#B42236": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#F5E3DF": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#EBBBB6": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#2266B4": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#E5E7EE": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#BFC9E1": {
+      "variable": "--ds-status-info-border"
+    },
+    "#8CADDA": {
+      "variable": "--ds-action-primary-bg"
+    },
+    "#759CD3": {
+      "variable": "--ds-action-primary-bg-hover"
+    },
+    "#5E8CCB": {
+      "variable": "--ds-action-primary-bg-pressed"
+    },
+    "#000000": {
+      "variable": "--ds-action-primary-fg"
+    },
+    "#181411": {
+      "variable": "--ds-action-secondary-bg"
+    },
+    "#221F1C": {
+      "variable": "--ds-action-secondary-bg-hover"
+    },
+    "#F2F0ED": {
+      "variable": "--ds-action-secondary-fg"
+    },
+    "#211F1E": {
+      "variable": "--ds-action-disabled-bg"
+    },
+    "#6A6866": {
+      "variable": "--ds-action-disabled-fg"
+    },
+    "#9E9993": {
+      "variable": "--ds-text-subtle"
+    },
+    "#0C0A07": {
+      "variable": "--ds-surface-page"
+    },
+    "#191816": {
+      "variable": "--ds-surface-sunken"
+    },
+    "#241E19": {
+      "variable": "--ds-surface-overlay"
+    },
+    "#2D2925": {
+      "variable": "--ds-border-default"
+    },
+    "#494745": {
+      "variable": "--ds-border-strong"
+    },
+    "#CDAD7C": {
+      "variable": "--ds-focus-ring"
+    },
+    "#4BDD8A": {
+      "variable": "--ds-status-success-fg"
+    },
+    "#1D2D1F": {
+      "variable": "--ds-status-success-bg"
+    },
+    "#2C573A": {
+      "variable": "--ds-status-success-border"
+    },
+    "#DDAA4B": {
+      "variable": "--ds-status-warning-fg"
+    },
+    "#2E2517": {
+      "variable": "--ds-status-warning-bg"
+    },
+    "#584525": {
+      "variable": "--ds-status-warning-border"
+    },
+    "#E85567": {
+      "variable": "--ds-status-danger-fg"
+    },
+    "#2F1A19": {
+      "variable": "--ds-status-danger-bg"
+    },
+    "#59282A": {
+      "variable": "--ds-status-danger-border"
+    },
+    "#4B8EDD": {
+      "variable": "--ds-status-info-fg"
+    },
+    "#1C212B": {
+      "variable": "--ds-status-info-bg"
+    },
+    "#2B3C56": {
+      "variable": "--ds-status-info-border"
+    }
+  },
+  "fonts": [
+    "Libre Baskerville",
+    "Inter"
+  ],
+  "allowTailwindColors": [],
+  "ignore": [
+    "brand/tokens.css",
+    "brand/**",
+    "public/**",
+    "**/*.svg",
+    "node_modules/**",
+    ".next/**",
+    "dist/**"
+  ]
+}

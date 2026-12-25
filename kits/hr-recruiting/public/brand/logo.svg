@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190.96 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M7 50A22.33 22.33 0 1 0 51.67 50A22.33 22.33 0 1 0 7 50ZM7 50A16.34 16.34 0 1 0 39.68 50A16.34 16.34 0 1 0 7 50ZM7 50A32.67 32.67 0 1 0 72.33 50A32.67 32.67 0 1 0 7 50ZM7 50A26.67 26.67 0 1 0 60.35 50A26.67 26.67 0 1 0 7 50ZM7 50A43 43 0 1 0 93 50A43 43 0 1 0 7 50ZM7 50A37.01 37.01 0 1 0 81.01 50A37.01 37.01 0 1 0 7 50Z" fill="#BE185D" fill-rule="evenodd"/><path d="M7 50A12 12 0 1 0 31 50A12 12 0 1 0 7 50Z" fill="#0EA5E9" data-tone="1" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Hireloop" fill="#1D1219" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M0 0H15V28H43V0H58V70H43V42H15V70H0Z"/><path transform="translate(64 0)" d="M0 0H14V10H0ZM0 16H14V70H0Z"/><path transform="translate(84 0)" d="M0 70V16H14V24Q20 14 34 16V31Q14 28 14 46V70Z"/><path transform="translate(124 0)" d="M54 48H14Q19 67 40 54L49 62C33 80 0 71 0 43C0 7 57 4 54 48ZM14 38H40C38 23 17 23 14 38Z"/><path transform="translate(184 0)" d="M0 0H14V70H0Z"/><path transform="translate(204 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(266 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(328 0)" d="M0 87V16H14V22C34 6 54 23 54 43S34 80 14 64V87ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/></g>
+    
+</svg>
