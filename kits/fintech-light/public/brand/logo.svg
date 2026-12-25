@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194.88 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M92.3 60.64L92.3 7.7L7.7 7.7L7.7 92.3L60.64 92.3L60.64 83.7L16.3 83.7L16.3 16.3L83.7 16.3L83.7 60.64ZM21.3 43.17L21.3 78.7L78.7 78.7L78.7 21.3L43.17 21.3L43.17 29.9L70.1 29.9L70.1 70.1L29.9 70.1L29.9 43.17Z" fill="#1F4ED8" fill-rule="evenodd"/><path d="M39.4 39.4L60.6 39.4L60.6 60.6L39.4 60.6Z" fill="#0EA5A4" data-tone="1" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Tallyfold" fill="#0E1525" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M0 0H56V14H36V70H20V14H0Z"/><path transform="translate(56 0)" d="M0 43C0 23 20 6 40 22V16H54V70H40V64C20 80 0 63 0 43ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/><path transform="translate(116 0)" d="M0 0H14V70H0Z"/><path transform="translate(136 0)" d="M0 0H14V70H0Z"/><path transform="translate(156 0)" d="M0 16H15L28 51L41 16H56L28 87H13L21 68Z"/><path transform="translate(218 0)" d="M8 70V29H0V16H8Q8 -4 36 0V12Q22 10 22 16H35V29H22V70Z"/><path transform="translate(260 0)" d="M0 43C0 6 56 6 56 43S0 80 0 43ZM14 43C14 23 42 23 42 43S14 63 14 43Z"/><path transform="translate(322 0)" d="M0 0H14V70H0Z"/><path transform="translate(342 0)" d="M0 43C0 23 20 6 40 22V0H54V70H40V64C20 80 0 63 0 43ZM14 43C14 23 40 23 40 43S14 63 14 43Z"/></g>
+    
+</svg>

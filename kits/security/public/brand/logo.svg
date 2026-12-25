@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212.8 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M50.83 46.91L72.5 11.03L50 20ZM53.09 49.17L95 50L75.98 35ZM52.26 52.26L72.5 88.97L75.98 65ZM49.17 53.09L27.5 88.97L50 80ZM46.91 50.83L5 50L24.02 65ZM47.74 47.74L27.5 11.03L24.02 35Z" fill="#15803D" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Keystone" fill="#0D140F" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M0 0H15V31L41 0H60L32 33L61 70H42L22 44L15 52V70H0Z"/><path transform="translate(69 0)" d="M10 16H42L52 26V48H14V58H48L38 70H10L0 60V26ZM14 28V37H38V28Z"/><path transform="translate(129 0)" d="M0 16H15L28 51L41 16H56L28 87H13L21 68Z"/><path transform="translate(193 0)" d="M44 29L32 33C29 24 14 24 14 31C14 38 45 33 45 54C45 76 5 77 0 57L13 53C16 63 31 61 31 55C31 47 0 52 0 32C0 11 38 8 44 29Z"/><path transform="translate(246 0)" d="M8 4H22V16H36V29H22V57H36V70H18L8 60V29H0V16H8Z"/><path transform="translate(290 0)" d="M10 16H42L52 26V60L42 70H10L0 60V26ZM14 29V57H38V29Z"/><path transform="translate(350 0)" d="M0 16H39L50 27V70H36V29H14V70H0Z"/><path transform="translate(408 0)" d="M10 16H42L52 26V48H14V58H48L38 70H10L0 60V26ZM14 28V37H38V28Z"/></g>
+    
+</svg>

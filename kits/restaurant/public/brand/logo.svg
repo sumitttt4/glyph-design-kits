@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213.64000000000001 48" fill="none">
+    <!-- Logo Icon -->
+    <svg x="0" y="0" width="48" height="48" viewBox="0 0 100 100">
+        <path d="M39.25 31.38A21.5 21.5 0 1 0 82.25 31.38A21.5 21.5 0 1 0 39.25 31.38ZM50 50A21.5 21.5 0 1 0 93 50A21.5 21.5 0 1 0 50 50ZM39.25 68.62A21.5 21.5 0 1 0 82.25 68.62A21.5 21.5 0 1 0 39.25 68.62ZM17.75 68.62A21.5 21.5 0 1 0 60.75 68.62A21.5 21.5 0 1 0 17.75 68.62ZM7 50A21.5 21.5 0 1 0 50 50A21.5 21.5 0 1 0 7 50ZM17.75 31.38A21.5 21.5 0 1 0 60.75 31.38A21.5 21.5 0 1 0 17.75 31.38Z" fill="#9F1239" fill-rule="evenodd"/>
+    </svg>
+    <!-- Brand Name -->
+    <g role="img" aria-label="Saltgrove" fill="#1F1416" fill-rule="evenodd" transform="translate(64 13.733333333333334) scale(0.28)"><path transform="translate(0 0)" d="M54 18L40 22C37 9 15 10 15 20C15 31 55 24 55 49C55 77 6 78 0 52L14 47C18 62 40 60 40 50C40 38 0 46 0 20C0 -6 47 -9 54 18Z"/><path transform="translate(61 0)" d="M4 28C4 14 43 7 43 33V59Q43 66 49 62V67Q37 76 30 64C-5 90 -16 40 29 37V30Q29 15 16 22Q20 36 7 34ZM29 42Q11 45 15 59Q20 68 29 58Z"/><path transform="translate(116 0)" d="M0 3L20 0V65H26V70H0V65H6V8H0Z"/><path transform="translate(148 0)" d="M0 21Q12 18 16 5H20V18H33V24H20V55Q20 67 32 60L34 64Q6 82 6 55V24H0Z"/><path transform="translate(188 0)" d="M54 16V63Q54 96 9 84L13 72Q40 80 40 62C20 76 0 61 0 42C0 23 20 6 40 22V16ZM14 42C14 23 40 23 40 42S14 61 14 42Z"/><path transform="translate(248 0)" d="M0 19L19 16V27C27 9 47 15 40 30Q31 35 29 24Q20 26 20 42V65H29V70H0V65H6V24H0Z"/><path transform="translate(295 0)" d="M0 43C0 6 52 6 52 43S0 80 0 43ZM15 43C15 13 37 13 37 43S15 73 15 43Z"/><path transform="translate(353 0)" d="M0 16H15L28 53L41 16H56L36 70H20Z"/><path transform="translate(415 0)" d="M47 41H15C14 66 32 70 45 54L48 57C34 83 0 71 0 44C0 6 48 6 47 41ZM15 36H33C33 15 17 13 15 36Z"/></g>
+    
+</svg>
